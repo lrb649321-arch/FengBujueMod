@@ -1,0 +1,26 @@
+{
+  "fengbujuemod:Madness": {
+    "NAMES": [
+      "疯狂"
+    ],
+    "DESCRIPTION": "伤害翻倍，不能打出技能牌。回合结束时自动退出，失去3点生命并获得1层虚弱。"
+  },
+  "fengbujuemod:PokerCounter": {
+    "NAMES": [
+      "牌型计数"
+    ],
+    "DESCRIPTION": "打出 扑克牌* 时计数+1。计数达到5时触发 同花顺：对所有敌人造成20点伤害，施加2层虚弱和1层易伤，并进入 疯狂 。"
+  },
+  "fengbujuemod:Preview": {
+    "NAMES": [
+      "预演"
+    ],
+    "DESCRIPTION": "检视抽牌堆顶部的X张牌。选择其中一张以0耗能打出。"
+  },
+  "fengbujuemod:PokerCard": {
+    "NAMES": [
+      "扑克牌*"
+    ],
+    "DESCRIPTION": "0费消耗保留攻击牌。死亡扑克遗物每回合提供。"
+  }
+}

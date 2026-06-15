@@ -1,0 +1,10 @@
+﻿{
+  "modid": "fengbujuemod",
+  "name": "Feng Bujue Mod",
+  "author_list": ["Codex"],
+  "description": "Adds Feng Bujue (Feng Bujue) from Thriller Paradise as a playable Slay the Spire character. Features Poker Counter and Madness Stance mechanics.",
+  "version": "1.0.0",
+  "sts_version": "12-22-2020",
+  "mts_version": "3.30.3",
+  "dependencies": ["basemod"]
+}

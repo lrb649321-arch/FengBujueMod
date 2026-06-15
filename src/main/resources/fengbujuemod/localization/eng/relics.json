@@ -1,0 +1,10 @@
+{
+    "fengbujuemod:DeathPoker":  {
+                                    "NAME":  "死亡扑克",
+                                    "DESCRIPTIONS":  [
+                                                         "At the start of each turn, add a #yPoker #yCard to your hand. NL Gain #yPoker #yCounter at battle start.",
+                                                         "",
+                                                         ""
+                                                     ]
+                                }
+}

@@ -1,0 +1,10 @@
+{
+    "fengbujuemod:DeathPoker":  {
+                                    "NAME":  "死亡扑克",
+                                    "DESCRIPTIONS":  [
+                                                         "每回合开始时，将一张 #y扑克牌* 加入手牌。 NL 战斗开始时获得 #y牌型计数 。",
+                                                         "",
+                                                         ""
+                                                     ]
+                                }
+}

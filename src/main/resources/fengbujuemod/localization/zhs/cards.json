@@ -1,0 +1,232 @@
+{
+  "fengbujuemod:card.BratLowKick": {
+    "NAME": "熊孩子的下段踢",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 施加 !M! 层 虚弱 。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 施加 !M! 层 虚弱 。"
+  },
+  "fengbujuemod:card.CorpseStrike": {
+    "NAME": "尸体打击",
+    "DESCRIPTION": "失去 !M! 点生命。 NL 造成 !D! 点伤害。 NL 若处于 疯狂 ：伤害×3并退出疯狂。",
+    "UPGRADE_DESCRIPTION": "失去 !M! 点生命。 NL 造成 !D! 点伤害。 NL 若处于 疯狂 ：伤害×3并退出疯狂。"
+  },
+  "fengbujuemod:card.SpiritAwakening": {
+    "NAME": "灵识觉醒",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 预演 3。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 预演 3。"
+  },
+  "fengbujuemod:PokerCard": {
+    "NAME": "扑克牌*",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 消耗 。 NL 保留 。 NL 牌型计数+1。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 消耗 。 NL 保留 。 NL 牌型计数+1。"
+  },
+  "fengbujuemod:card.ColdBloodHeadshot": {
+    "NAME": "冷血爆头",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 若目标有 虚弱 ，改为造成24点。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 若目标有 虚弱 ，改为造成32点。"
+  },
+  "fengbujuemod:card.SpiritPunch": {
+    "NAME": "灵识拳",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点 格挡 。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点 格挡 。"
+  },
+  "fengbujuemod:card.M1911Shot": {
+    "NAME": "M1911射击",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 预演 1。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 预演 1。"
+  },
+  "fengbujuemod:card.BlueCatKick": {
+    "NAME": "蓝猫踢",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 施加 !M! 层 虚弱 。 NL 若敌人意图攻击，施加2层。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 施加 !M! 层 虚弱 。 NL 若敌人意图攻击，施加3层。"
+  },
+  "fengbujuemod:card.PokerScatter": {
+    "NAME": "扑克散射",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 将1张 扑克牌* 加入手牌。",
+    "UPGRADE_DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 将1张 扑克牌* 加入手牌。"
+  },
+  "fengbujuemod:card.MadRush": {
+    "NAME": "疯狂冲锋",
+    "DESCRIPTION": "若处于 疯狂 ：造成21点伤害并退出疯狂。 NL 否则：造成7点伤害并进入 疯狂 。",
+    "UPGRADE_DESCRIPTION": "若处于 疯狂 ：造成28点伤害并退出疯狂。 NL 否则：造成9点伤害并进入 疯狂 。"
+  },
+  "fengbujuemod:card.MonsterScythe": {
+    "NAME": "怪物镰刀",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 若目标生命低于50%，改为22点。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 若目标生命低于50%，改为27点。"
+  },
+  "fengbujuemod:card.MarkIIToss": {
+    "NAME": "马克II投掷",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点 格挡 。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点 格挡 。"
+  },
+  "fengbujuemod:card.MechanismBreak": {
+    "NAME": "机制破坏",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 施加1层 易伤 和1层 虚弱 。 NL 若处于 疯狂 ，改为2层。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 施加2层 易伤 和2层 虚弱 。"
+  },
+  "fengbujuemod:card.Catharsis": {
+    "NAME": "宣泄",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点 格挡 。 NL 若处于 疯狂 ：效果翻倍并退出疯狂。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !B! 点 格挡 。 NL 若处于 疯狂 ：效果翻倍并退出疯狂。"
+  },
+  "fengbujuemod:card.ScriptRewrite": {
+    "NAME": "剧本改写",
+    "DESCRIPTION": "?? !D!??? ???? NL ?? ????+1 ? NL ?? ?",
+    "UPGRADE_DESCRIPTION": "??7??? ???? NL ?? ????+1 ? NL ?? ?"
+  },
+  "fengbujuemod:card.GazingAtTheSea": {
+    "NAME": "望海",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 本场战斗 扑克牌* 伤害+3。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 本场战斗 扑克牌* 伤害+5。 NL 消耗 。"
+  },
+  "fengbujuemod:card.DemonDescent": {
+    "NAME": "恶魔降临",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 进入 疯狂 。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 进入 疯狂 。 NL 消耗 。"
+  },
+  "fengbujuemod:card.EntropyJudgment": {
+    "NAME": "熵判决",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 本回合目标力量-!M!。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 本回合目标力量-!M!。"
+  },
+  "fengbujuemod:card.RoyalFlush": {
+    "NAME": "皇家同花顺",
+    "DESCRIPTION": "消耗所有牌型计数。 NL 造成30点伤害，每层计数+10。 NL 至少需要3层计数。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "消耗所有牌型计数。 NL 造成40点伤害，每层计数+15。 NL 至少需要3层计数。 NL 消耗 。"
+  },
+  "fengbujuemod:card.CarelessRepair": {
+    "NAME": "粗心修复",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 回复 !M! 点生命。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 回复 !M! 点生命。 NL 消耗 。"
+  },
+  "fengbujuemod:card.BetterRepair": {
+    "NAME": "更好修复",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 回复 !M! 点生命。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 回复 !M! 点生命。"
+  },
+  "fengbujuemod:card.SpiritGuard": {
+    "NAME": "灵识护盾",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 预演 2。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 预演 2。"
+  },
+  "fengbujuemod:card.HatredEye": {
+    "NAME": "仇恨之眼",
+    "DESCRIPTION": "对所有敌人施加 !M! 层 易伤 。 NL 获得 !B! 点 格挡 。",
+    "UPGRADE_DESCRIPTION": "对所有敌人施加 !M! 层 易伤 。 NL 获得 !B! 点 格挡 。"
+  },
+  "fengbujuemod:card.SpiderSilk": {
+    "NAME": "蛛丝",
+    "DESCRIPTION": "施加 !M! 层 虚弱 。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "施加 !M! 层 虚弱 。 NL 消耗 。"
+  },
+  "fengbujuemod:card.ForcedDeduction": {
+    "NAME": "强制推理",
+    "DESCRIPTION": "抽 !M! 张牌。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "抽 !M! 张牌。 NL 不再消耗。"
+  },
+  "fengbujuemod:card.WangFirstAid": {
+    "NAME": "王叹之急救",
+    "DESCRIPTION": "回复 !M! 点生命。",
+    "UPGRADE_DESCRIPTION": "回复 !M! 点生命。"
+  },
+  "fengbujuemod:card.ScriptDeduction": {
+    "NAME": "剧本推理",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 抽 !M! 张牌。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 抽 !M! 张牌。"
+  },
+  "fengbujuemod:card.DragonShield": {
+    "NAME": "龙盾",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 获得 !M! 层 荆棘 。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 获得 !M! 层 荆棘 。"
+  },
+  "fengbujuemod:card.LikeRain": {
+    "NAME": "似雨",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 手牌中每有1张能力牌，额外获得 !M! 点格挡。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点 格挡 。 NL 手牌中每有1张能力牌，额外获得 !M! 点格挡。"
+  },
+  "fengbujuemod:card.WoodyDeal": {
+    "NAME": "伍迪交易",
+    "DESCRIPTION": "失去 !M! 点生命。 NL 获得2点能量。 NL 抽3张牌。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "失去 !M! 点生命。 NL 获得2点能量。 NL 抽3张牌。 NL 消耗 。"
+  },
+  "fengbujuemod:card.PuzzleTime": {
+    "NAME": "解谜时间",
+    "DESCRIPTION": "下回合获得 !M! 点能量。 NL 预演 5。",
+    "UPGRADE_DESCRIPTION": "下回合获得 !M! 点能量。 NL 预演 5。"
+  },
+  "fengbujuemod:card.GoblinGas": {
+    "NAME": "哥布林瓦斯",
+    "DESCRIPTION": "对所有敌人施加 !M! 层 中毒 和1层 虚弱 。",
+    "UPGRADE_DESCRIPTION": "对所有敌人施加 !M! 层 中毒 和2层 虚弱 。"
+  },
+  "fengbujuemod:card.PokerCashSpeed": {
+    "NAME": "扑克兑现·速",
+    "DESCRIPTION": "需要2层牌型计数。 NL 消耗2层计数。 NL 抽 !M! 张牌。 NL 获得1点能量。",
+    "UPGRADE_DESCRIPTION": "需要2层牌型计数。 NL 消耗2层计数。 NL 抽 !M! 张牌。 NL 获得1点能量。"
+  },
+  "fengbujuemod:card.PokerCashSuppress": {
+    "NAME": "扑克兑现·压制",
+    "DESCRIPTION": "需要2层牌型计数。 NL 消耗2层计数。 NL 对所有敌人施加 !M! 层 虚弱 和2层 易伤 。",
+    "UPGRADE_DESCRIPTION": "需要2层牌型计数。 NL 消耗2层计数。 NL 对所有敌人施加 !M! 层 虚弱 和3层 易伤 。"
+  },
+  "fengbujuemod:card.PeakPerformance": {
+    "NAME": "巅峰状态",
+    "DESCRIPTION": "获得 !M! 点 力量 。 NL 获得 !M! 点 敏捷 。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "获得 !M! 点 力量 。 NL 获得 !M! 点 敏捷 。 NL 消耗 。"
+  },
+  "fengbujuemod:card.SCP500": {
+    "NAME": "SCP-500",
+    "DESCRIPTION": "回复 !M! 点生命。 NL 移除所有负面效果。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "回复 !M! 点生命。 NL 移除所有负面效果。 NL 消耗 。"
+  },
+  "fengbujuemod:card.EndlessGrenadeBox": {
+    "NAME": "无尽手雷箱",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害 !M! 次。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "对所有敌人造成 !D! 点伤害 !M! 次。 NL 消耗 。"
+  },
+  "fengbujuemod:card.FearRatingGift": {
+    "NAME": "恐惧评级礼物",
+    "DESCRIPTION": "施加 !M! 层 易伤 。 NL 获得 !B! 点 格挡 。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "施加 !M! 层 易伤 。 NL 获得 !B! 点 格挡 。 NL 消耗 。"
+  },
+  "fengbujuemod:card.ColdBloodManiac": {
+    "NAME": "冷血狂人",
+    "DESCRIPTION": "每回合开始时，若处于 疯狂 ，额外抽 !M! 张牌。",
+    "UPGRADE_DESCRIPTION": "每回合开始时，若处于 疯狂 ，额外抽 !M! 张牌。 NL 耗能减为0。"
+  },
+  "fengbujuemod:card.MadDemon": {
+    "NAME": "狂魔",
+    "DESCRIPTION": "每次进入 疯狂 时，对所有敌人造成 !M! 点伤害。",
+    "UPGRADE_DESCRIPTION": "每次进入 疯狂 时，对所有敌人造成 !M! 点伤害。"
+  },
+  "fengbujuemod:card.SpiritBodyArt": {
+    "NAME": "灵识体术",
+    "DESCRIPTION": "处于 疯狂 时，打出一张攻击牌获得 !M! 点 格挡 。",
+    "UPGRADE_DESCRIPTION": "处于 疯狂 时，打出一张攻击牌获得 !M! 点 格挡 。"
+  },
+  "fengbujuemod:card.DerivatorContract": {
+    "NAME": "衍生物契约",
+    "DESCRIPTION": "每回合开始时，将 !M! 张 扑克牌* 加入手牌。",
+    "UPGRADE_DESCRIPTION": "每回合开始时，将 !M! 张 扑克牌* 加入手牌。 NL 耗能减为0。"
+  },
+  "fengbujuemod:card.Overload": {
+    "NAME": "超载",
+    "DESCRIPTION": "打出 扑克牌* 时，对随机敌人造成 !M! 点伤害。",
+    "UPGRADE_DESCRIPTION": "打出 扑克牌* 时，对随机敌人造成 !M! 点伤害。"
+  },
+  "fengbujuemod:card.PlanTheWorld": {
+    "NAME": "计划世界",
+    "DESCRIPTION": "??????? ?? !M! ?",
+    "UPGRADE_DESCRIPTION": "??????? ?? !M! ?"
+  },
+  "fengbujuemod:card.OrderCollapse": {
+    "NAME": "秩序崩坏",
+    "DESCRIPTION": "所有敌人失去 !M! 点 力量 。 NL 敌人死亡时对所有敌人造成12点伤害。",
+    "UPGRADE_DESCRIPTION": "所有敌人失去 !M! 点 力量 。 NL 敌人死亡时对所有敌人造成12点伤害。"
+  },
+  "fengbujuemod:card.BraveFearless": {
+    "NAME": "无畏无惧",
+    "DESCRIPTION": "受到伤害时，本回合获得 !M! 点临时 力量 。",
+    "UPGRADE_DESCRIPTION": "受到伤害时，本回合获得 !M! 点临时 力量 。"
+  }
+}

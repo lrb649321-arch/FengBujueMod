@@ -1,0 +1,101 @@
+{
+  "fengbujuemod:MadnessStance": {
+    "NAME": "疯狂",
+    "DESCRIPTIONS": [
+      "伤害翻倍。不能打出技能牌。回合结束时退出并失去3点生命。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:PokerCounter": {
+    "NAME": "牌型计数",
+    "DESCRIPTIONS": [
+      "计数："
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:ColdBloodManiac": {
+    "NAME": "冷血狂人",
+    "DESCRIPTIONS": [
+      "疯狂时，每回合多抽 ",
+      " 张牌。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:MadDemon": {
+    "NAME": "狂魔",
+    "DESCRIPTIONS": [
+      "每次进入疯狂时，对所有敌人造成 ",
+      " 点伤害。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:SpiritBodyArt": {
+    "NAME": "灵识体术",
+    "DESCRIPTIONS": [
+      "疯狂时每打出一张攻击牌，获得 ",
+      " 点格挡。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:DerivatorContract": {
+    "NAME": "衍生物契约",
+    "DESCRIPTIONS": [
+      "每回合开始将 ",
+      " 张扑克牌*加入手牌。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:Overload": {
+    "NAME": "超载",
+    "DESCRIPTIONS": [
+      "打出扑克牌*时，对随机敌人造成 ",
+      " 点伤害。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:PlanTheWorld": {
+    "NAME": "计划世界",
+    "DESCRIPTIONS": [
+      "??????? ?? ",
+      " ?"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:OrderCollapse": {
+    "NAME": "秩序崩坏",
+    "DESCRIPTIONS": [
+      "敌人力量-",
+      "。敌人死亡时对所有敌人造成 ",
+      " 点伤害。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  },
+  "fengbujuemod:BraveFearless": {
+    "NAME": "无畏无惧",
+    "DESCRIPTIONS": [
+      "受到伤害时，本回合获得 ",
+      " 点临时力量。"
+    ],
+    "UPGRADE_DESCRIPTION": [
+      ""
+    ]
+  }
+}
